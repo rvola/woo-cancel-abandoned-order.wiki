@@ -5,9 +5,9 @@ function woa_custom_gateways_hook( $gateways ) {
      $gateways[] = 'cod'; // Example for Delivery.
      $gateways[] = 'stripe'; // Example for Stripe.
 
-     return $gateways
+     return $gateways;
 }
-add_filter( 'woo_cao-gateways', 'woa_custom_gateways_hook', 10, 1 );
+add_filter( 'woo_cao_gateways', 'woa_custom_gateways_hook', 10, 1 );
 </pre>
 
 To find the gateways, just look in the url, the "**section**" field in the administration of your WooCommerce, heading: "**Checkout**"
