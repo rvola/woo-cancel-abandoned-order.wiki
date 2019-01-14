@@ -3,7 +3,7 @@ Just paste this snippet into your functions.php file
 <pre>
 function woa_custom_gateways_hook( $gateways ) {
      $gateways[] = 'cod'; // Delivery for example.
-     $gateways[] = 'stripe'; // Stripe for example.
+     $gateways[] = 'stripe_p24'; // Stripe P24 for example.
 
      return $gateways;
 }
