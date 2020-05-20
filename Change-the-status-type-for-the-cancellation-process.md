@@ -13,6 +13,6 @@ function woa_custom_statustocancel_hook( $status ) {
 
 	return $status;
 }
-add_filter( 'woo_cao_statustocancel', 'woa_custom_statustocancel_hook', 10, 1 
+add_filter( 'woo_cao_statustocancel', 'woa_custom_statustocancel_hook', 10, 1 );
 </pre>
 
