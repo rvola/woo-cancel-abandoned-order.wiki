@@ -4,12 +4,12 @@ Just paste this snippet into your functions.php file
 <pre>
 function woa_custom_statustocancel_hook( $status ) {
 	// More explication on WooCommerce status : https://docs.woocommerce.com/document/managing-orders/
-	$status[] = 'pending';
-	$status[] = 'on-hold';
-	$status[] = 'processing';
-	//$status[] = 'completed';
-	//$status[] = 'refunded';
-	//$status[] = 'failed';
+	$status[] = 'wc-pending';
+	$status[] = 'wc-on-hold';
+	$status[] = 'wc-processing';
+	//$status[] = 'wc-completed';
+	//$status[] = 'wc-refunded';
+	//$status[] = 'wc-failed';
 
 	return $status;
 }
